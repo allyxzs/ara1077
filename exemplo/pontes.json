@@ -1,0 +1,64 @@
+{
+  "bridges": [
+    {
+      "name": "Aurora Bridge",
+      "river": "Rio Claro",
+      "region": "Central",
+      "year": 1968,
+      "length_m": 420,
+      "condition": "fair",
+      "x": 52,
+      "y": 48
+    },
+    {
+      "name": "Farol Bridge",
+      "river": "Rio Maré",
+      "region": "East",
+      "year": 1985,
+      "length_m": 260,
+      "condition": "good",
+      "x": 78,
+      "y": 38
+    },
+    {
+      "name": "Serra Azul Bridge",
+      "river": "Rio Pedra",
+      "region": "West",
+      "year": 1954,
+      "length_m": 180,
+      "condition": "poor",
+      "x": 22,
+      "y": 30
+    },
+    {
+      "name": "Jardim Bridge",
+      "river": "Rio Claro",
+      "region": "Central",
+      "year": 2008,
+      "length_m": 95,
+      "condition": "good",
+      "x": 58,
+      "y": 62
+    },
+    {
+      "name": "Porto Bridge",
+      "river": "Rio Maré",
+      "region": "East",
+      "year": 1972,
+      "length_m": 310,
+      "condition": "fair",
+      "x": 84,
+      "y": 58
+    },
+    {
+      "name": "Vale Verde Bridge",
+      "river": "Rio Vale",
+      "region": "South",
+      "year": 1939,
+      "length_m": 140,
+      "condition": "critical",
+      "x": 38,
+      "y": 82
+    }
+  ]
+}
