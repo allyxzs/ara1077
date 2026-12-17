@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" aria-label="Bridges by condition">
+<rect width="880" height="420" fill="#06181f"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#eafcff">ARA 1077 — Bridges by condition</text>
+<text x="40" y="110" font-family="monospace" font-size="17" fill="#bdeefb">good</text><rect x="190" y="86" width="460.0" height="38" rx="10" fill="#34d399"/><text x="662.0" y="110" font-family="monospace" font-size="17" font-weight="700" fill="#ffffff">2</text>
+<text x="40" y="186" font-family="monospace" font-size="17" fill="#bdeefb">fair</text><rect x="190" y="162" width="460.0" height="38" rx="10" fill="#facc15"/><text x="662.0" y="186" font-family="monospace" font-size="17" font-weight="700" fill="#ffffff">2</text>
+<text x="40" y="262" font-family="monospace" font-size="17" fill="#bdeefb">poor</text><rect x="190" y="238" width="230.0" height="38" rx="10" fill="#ffb340"/><text x="432.0" y="262" font-family="monospace" font-size="17" font-weight="700" fill="#ffffff">1</text>
+<text x="40" y="338" font-family="monospace" font-size="17" fill="#bdeefb">critical</text><rect x="190" y="314" width="230.0" height="38" rx="10" fill="#ff5a5a"/><text x="432.0" y="338" font-family="monospace" font-size="17" font-weight="700" fill="#ffffff">1</text>
+</svg>
